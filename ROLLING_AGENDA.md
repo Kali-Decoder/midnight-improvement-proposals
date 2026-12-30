@@ -20,10 +20,16 @@ This index holds the rolling agenda for MIP working sessions. It's purpose is to
 
 ## Agenda
 
-- 7 July 2026 -- MIP-0007 Midnight Name Service (Facu, Nicolas Di Prima)
-- 14 July 2026 -- Agenda doc, MIP-0007, PR cleanup
-- 21 July 2026 -- Aura to BABE, MIP-0007
-- 28 July 2026 -- special guest (specific MIP review)
-- 4 August 2026 -- template reference changes, PR cleanup, assign specific MIP review session
-- 11 August 2026 -- maintenance session
-- 12 August 2026 -- MIP-0014: Native Unshielded Token Standard (Jay Albert) (wallet-wg) 
+- 7 July 2026 -- MIP-0007 Midnight Name Service (Facu, Nicolas Di Prima)  
+- 14 July 2026 -- Agenda doc, MIP-0007, PR cleanup  
+- 21 July 2026 -- Aura to BABE, MIP-0007  
+- 28 July 2026 -- special guest (specific MIP review)  
+- 4 August 2026 -- template reference changes, PR cleanup, assign specific MIP review session  
+- 11 August 2026 -- maintenance session  
+- 12 August 2026 -- MIP-0014: Native Unshielded Token Standard (Jay Albert) (wallet-wg)  
+- 25 August 2026 -- PR maintenance, MIP-0014 updates, MIP-0011 date assignment  
+- 1 September 2026 -- MIP-0014 update, agenda/scheduling, preprod sync times, NIGHT staking, MIP-0013  
+- 16 September 2026 -- MIP-0011: Shielded Token Standard (OpenZeppelin) (wallet-wg)  
+- 22 September 2026 -- MIP-0018: On-chain Token Meta Standard scheduled for wallet-wg (Edward Alvarado), MPS-xxx Token Registry, repo maintenenace, numbering conventions  
+- 13 October 2026 -- MPS votes: MPS-0001, MPS-0015 (editors)  
+- 17 November 2026 -- MIP votes: MIP-0018 (editors)  
